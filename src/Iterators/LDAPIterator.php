@@ -246,20 +246,19 @@ final class LDAPIterator implements Iterator
         return $attributeValue;
     }
 
-    public function current(): mixed
+    #[\ReturnTypeWillChange]
+    public function current()
     {
-        /*
         if (! is_array($this->current)) {
             $this->rewind();
         }
         if (! is_array($this->current)) {
-            return null;
+            return;
         }
-        */
-        Debug::Show($this->current);
+
         return $this->current;
-        
     }
+
 
     public function key(): mixed
     {
