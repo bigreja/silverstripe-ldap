@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tasks;
+namespace Catolica\LDAP\Tasks;
 
 use SilverStripe\Control\Director;
 use SilverStripe\Control\HTTPRequest;

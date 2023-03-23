@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tasks;
+namespace Catolica\LDAP\Tasks;
 
 use Exception;
 use SilverStripe\Control\Director;

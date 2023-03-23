@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Model;
+namespace Catolica\LDAP\Model;
 
 use Exception;
 use Iterator;

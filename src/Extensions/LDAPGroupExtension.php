@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Extensions;
+namespace Catolica\LDAP\Extensions;
 
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\GridField\GridField;

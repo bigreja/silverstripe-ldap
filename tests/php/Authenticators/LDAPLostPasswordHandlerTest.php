@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tests\Authenticators;
+namespace Catolica\LDAP\Tests\Authenticators;
 
 use SilverStripe\Control\HTTPRequest;
 use SilverStripe\Core\Config\Config;

@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Iterators;
+namespace Catolica\LDAP\Iterators;
 
 use Iterator;
 use Laminas\Ldap\ErrorHandler;

@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Authenticators;
+namespace Catolica\LDAP\Authenticators;
 
 use SilverStripe\LDAP\Forms\LDAPLoginForm;
 use SilverStripe\Security\MemberAuthenticator\LoginHandler;

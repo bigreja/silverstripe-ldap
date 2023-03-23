@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tests\Model;
+namespace Catolica\LDAP\Tests\Model;
 
 use SilverStripe\Dev\TestOnly;
 use SilverStripe\LDAP\Model\LDAPGateway;

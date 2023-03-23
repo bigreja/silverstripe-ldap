@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Forms;
+namespace Catolica\LDAP\Forms;
 
 use SilverStripe\LDAP\Services\LDAPService;
 use SilverStripe\Control\RequestHandler;

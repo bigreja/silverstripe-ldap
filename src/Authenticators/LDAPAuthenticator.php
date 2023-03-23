@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Authenticators;
+namespace Catolica\LDAP\Authenticators;
 
 use SilverStripe\Control\Controller;
 use SilverStripe\Control\Email\Email;

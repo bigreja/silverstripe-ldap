@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tests;
+namespace Catolica\LDAP\Tests;
 
 use SilverStripe\Dev\SapphireTest;
 use SilverStripe\LDAP\Authenticators\LDAPAuthenticator;

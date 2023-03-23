@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Forms;
+namespace Catolica\LDAP\Forms;
 
 use Exception;
 use SilverStripe\LDAP\Authenticators\LDAPAuthenticator;

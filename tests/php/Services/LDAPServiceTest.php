@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Tests\Services;
+namespace Catolica\LDAP\Tests\Services;
 
 use SilverStripe\Assets\Image;
 use SilverStripe\Core\Config\Config;

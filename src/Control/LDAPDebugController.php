@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Control;
+namespace Catolica\LDAP\Control;
 
 use SilverStripe\CMS\Controllers\ContentController;
 use SilverStripe\Control\HTTPRequest;

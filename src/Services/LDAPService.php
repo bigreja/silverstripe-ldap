@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Services;
+namespace Catolica\LDAP\Services;
 
 use Exception;
 use Psr\Log\LoggerInterface;

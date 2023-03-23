@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Jobs;
+namespace Catolica\LDAP\Jobs;
 
 use Exception;
 use SilverStripe\LDAP\Tasks\LDAPMemberSyncTask;

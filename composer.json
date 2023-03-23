@@ -1,5 +1,5 @@
 {
-    "name": "silverstripe/ldap",
+    "name": "catolica/ldap",
     "description": "Adds LDAP support to SilverStripe including user synchronisation and authentication",
     "type": "silverstripe-vendormodule",
     "keywords": [

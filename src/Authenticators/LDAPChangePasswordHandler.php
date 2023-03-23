@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\LDAP\Authenticators;
+namespace Catolica\LDAP\Authenticators;
 
 use SilverStripe\LDAP\Forms\LDAPChangePasswordForm;
 use SilverStripe\Security\MemberAuthenticator\ChangePasswordHandler;
